@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nikhil Sharma — Graphic Designer</title>
+  <meta name="description" content="Portfolio of Nikhil Sharma, a graphic designer specializing in brand identity, layouts, UI/UX, and social media creatives." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Social preview -->
+  <meta property="og:title" content="Nikhil Sharma — Graphic Designer" />
+  <meta property="og:description" content="Brand identity, UI/UX, packaging, and social media design." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://placehold.co/1200x630/7C3AED/ffffff?text=Nikhil+Sharma+Portfolio" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Favicon (inline, no extra file needed) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%237C3AED'/%3E%3Ctext x='50' y='62' font-size='58' text-anchor='middle' fill='white' font-family='Arial, sans-serif'%3ENS%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip-to-content" href="#main">Skip to content</a>
+
+  <!-- Header / Nav -->
+  <header class="header">
+    <div class="container nav-wrapper">
+      <a class="logo" href="#">Nikhil Sharma</a>
+
+      <!-- Mobile menu toggle (no JS) -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true" />
+      <label for="nav-toggle" class="hamburger" aria-label="Toggle menu" aria-controls="site-nav">
+        <span></span>
+      </label>
+
+      <nav class="site-nav" id="site-nav" role="navigation">
+        <ul>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a class="btn btn-small" href="#contact">Let’s talk</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="container grid two-col">
+        <div class="hero-copy">
+          <p class="eyebrow">Graphic Designer</p>
+          <h1>Hi, I'm <span class="text-gradient">Nikhil Sharma</span>.</h1>
+          <p class="lead">I craft bold brand identities, clean layouts, and scroll‑stopping social creatives that make brands unforgettable.</p>
+
+          <div class="cta-group">
+            <a class="btn btn-primary" href="#work">View my work</a>
+            <a class="btn btn-outline" href="assets/resume.pdf" target="_blank" rel="noopener">Download resume</a>
+          </div>
+
+          <div class="stats">
+            <div><strong>5+ yrs</strong><span>Experience</span></div>
+            <div><strong>120+</strong><span>Projects</span></div>
+            <div><strong>24</strong><span>Clients</span></div>
+          </div>
+
+          <div class="tools">
+            <span class="badge">Illustrator</span>
+            <span class="badge">Photoshop</span>
+            <span class="badge">Figma</span>
+            <span class="badge">InDesign</span>
+            <span class="badge">After Effects</span>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img class="hero-img" src="https://placehold.co/640x760/png?text=Nikhil+Sharma" alt="Nikhil Sharma portrait or hero graphic" />
+          <span class="decor-blob" aria-hidden="true"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work -->
+    <section class="work" id="work">
+      <div class="container">
+        <div class="section-head">
+          <h2>Selected Work</h2>
+          <p>Branding, packaging, posters, and UI/UX case studies.</p>
+        </div>
+
+        <div class="work-grid">
+          <a class="card" href="#" aria-label="Aura Coffee — Branding and Packaging">
+            <figure>
+              <img src="https://placehold.co/800x600/png?text=Project+01+-+Branding" alt="Aura Coffee branding and packaging mockups" />
+              <figcaption>
+                <h3>Aura Coffee</h3>
+                <p>Brand Identity • Packaging</p>
+              </figcaption>
+            </figure>
+          </a>
+
+          <a class="card" href="#" aria-label="Muse App — UI/UX Design">
+            <figure>
+              <img src="https://placehold.co/800x600/png?text=Project+02+-+UI%2FUX" alt="Mobile app UI screens for Muse App" />
+              <figcaption>
+                <h3>Muse App</h3>
+                <p>UI/UX • Design System</p>
+              </figcaption>
+            </figure>
+          </a>
+
+          <a class="card" href="#" aria-label="Revolt Festival — Poster Series">
+            <figure>
+              <img src="https://placehold.co/800x600/png?text=Project+03+-+Posters" alt="Vibrant poster series for music festival" />
+              <figcaption>
+                <h3>Revolt Festival</h3>
+                <p>Poster Series • Art Direction</p>
+              </figcaption>
+            </figure>
+          </a>
+
+          <a class="card" href="#" aria-label="Natura Skincare — Packaging and Identity">
+          <figure>
+              <img src="https://placehold.co/800x600/png?text=Project+04+-+Packaging" alt="Minimal skincare packaging and labels" />
+              <figcaption>
+                <h3>Natura Skincare</h3>
+                <p>Packaging • Brand System</p>
+              </figcaption>
+            </figure>
+          </a>
+
+          <a class="card" href="#" aria-label="Bolt — Landing Page Design">
+            <figure>
+              <img src="https://placehold.co/800x600/png?text=Project+05+-+Web" alt="Landing page UI for startup website" />
+              <figcaption>
+                <h3>Bolt</h3>
+                <p>Web • Landing Page</p>
+              </figcaption>
+            </figure>
+          </a>
+
+          <a class="card" href="#" aria-label="Social Glow — Social Media Creatives">
+            <figure>
+              <img src="https://placehold.co/800x600/png?text=Project+06+-+Social+Media" alt="Social media carousels and ads" />
+              <figcaption>
+                <h3>Social Glow</h3>
+                <p>Social Media • Content Design</p>
+              </figcaption>
+            </figure>
+          </a>
+        </div>
+
+        <div class="center">
+          <a class="btn btn-outline" href="#" target="_blank" rel="noopener">See more on Behance/Dribbble</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-head">
+          <h2>Services</h2>
+          <p>From identity to execution, I design for clarity and impact.</p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="icon">🎨</div>
+            <h3>Brand Identity</h3>
+            <p>Logos, color systems, typography, and brand guidelines that scale.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="icon">🖥️</div>
+            <h3>UI/UX Design</h3>
+            <p>Web and app interfaces, design systems, and responsive layouts.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="icon">📦</div>
+            <h3>Packaging</h3>
+            <p>Shelf-ready packaging and mockups that connect product with people.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="icon">📱</div>
+            <h3>Social Creatives</h3>
+            <p>Campaigns, carousels, and ads optimized for engagement.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+      <div class="container grid two-col">
+        <div>
+          <h2>About me</h2>
+          <p>I'm a designer obsessed with bold visuals and clear systems. I’ve worked across startups and agencies, helping brands communicate with personality and precision.</p>
+          <p>When I’m not designing, you’ll find me exploring type, color studies, or building design kits for faster workflows.</p>
+
+          <ul class="skills">
+            <li>Logo & Identity</li>
+            <li>Editorial & Layout</li>
+            <li>Design Systems</li>
+            <li>Motion Basics</li>
+            <li>Prototyping</li>
+          </ul>
+
+          <div class="mini-cta">
+            <a class="btn btn-primary" href="#contact">Start a project</a>
+          </div>
+        </div>
+
+        <div class="about-side">
+          <img class="about-img" src="https://placehold.co/560x640/png?text=Workspace%2FProcess" alt="Workspace or process shot" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+      <div class="container">
+        <div class="testi-list">
+          <blockquote class="testi">
+            “Nikhil elevated our brand with a cohesive identity and packaging that customers love.”
+            <cite>— Ayesha K., Founder, Natura</cite>
+          </blockquote>
+
+          <blockquote class="testi">
+            “Fast, thoughtful, and detail‑oriented. The UI kit saved our dev team weeks.”
+            <cite>— Raj S., Product Lead, Muse</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <h2>Let’s build something great</h2>
+          <p>Tell me about your project and timeline. I’ll get back within 24 hours.</p>
+        </div>
+
+        <!-- Replace the action below with your Formspree/Netlify form endpoint -->
+        <form class="contact-form" action="https://formspree.io/f/your-id" method="POST">
+          <div class="form-row">
+            <label>
+              Name
+              <input type="text" name="name" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" required />
+            </label>
+          </div>
+
+          <label>
+            Project type
+            <select name="project">
+              <option>Brand Identity</option>
+              <option>UI/UX</option>
+              <option>Packaging</option>
+              <option>Social Creatives</option>
+              <option>Other</option>
+            </select>
+          </label>
+
+          <label>
+            Message
+            <textarea name="message" rows="5" placeholder="A brief about your goals, scope, and timeline…" required></textarea>
+          </label>
+
+          <div class="cta-group">
+            <button class="btn btn-primary" type="submit">Send message</button>
+            <a class="btn btn-outline" href="mailto:hello@nikhil.design">Email directly</a>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container foot-grid">
+      <div>
+        <div class="logo">Nikhil Sharma</div>
+        <p class="muted">© <span id="year">2025</span> All rights reserved.</p>
+      </div>
+
+      <ul class="socials">
+        <li><a href="#" aria-label="Behance">Behance</a></li>
+        <li><a href="#" aria-label="Dribbble">Dribbble</a></li>
+        <li><a href="#" aria-label="Instagram">Instagram</a></li>
+        <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+        <li><a href="mailto:hello@nikhil.design" aria-label="Email">Email</a></li>
+      </ul>
+    </div>
+    <a class="to-top" href="#home" aria-label="Back to top">↑</a>
+  </footer>
+
+  <!-- No JS needed; year fallback is static -->
+</body>
+</html>
